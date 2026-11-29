@@ -1,1 +1,1 @@
-worker: python s.py
+worker: python k.py
